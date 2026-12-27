@@ -753,7 +753,7 @@ public class RaceLobbyScreen extends Screen {
                     if (this.client != null && this.client.player != null) {
                         this.client.player.sendMessage(Text.literal("§cЭта карта пока в разработке. Выберите 1 или 2."), true);
                     }
-                    return;
+                    return true;
                 }
                 RaceLobbyData.setSelectedMapIndex(selectedMapIndex);
                 ClientPlayNetworking.send(new RaceNetwork.SelectMapPayload(selectedMapIndex));
